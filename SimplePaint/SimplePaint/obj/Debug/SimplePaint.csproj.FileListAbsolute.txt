@@ -1,0 +1,11 @@
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe.config
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\bin\Debug\SimplePaint.exe
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\bin\Debug\SimplePaint.pdb
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.AssemblyReference.cache
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.SuggestedBindingRedirects.cache
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.Form1.resources
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.Properties.Resources.resources
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.GenerateResource.cache
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.csproj.CoreCompileInputs.cache
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.exe
+C:\Users\24300456\source\repos\SimplePaint\SimplePaint\obj\Debug\SimplePaint.pdb
