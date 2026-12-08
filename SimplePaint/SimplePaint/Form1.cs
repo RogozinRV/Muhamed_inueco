@@ -30,6 +30,10 @@ namespace SimplePaint
             button1.Click += Button1_Click;
             button2.Click += Button2_Click;
             button4.Click += Button4_Click;
+            button6.Click += Button6_Click;
+            button8.Click += Button8_Click;
+            button9.Click += Button9_Click;
+            button10.Click += Button10_Click;
         }
 
         private void Form1_Load(object sender, EventArgs e)
@@ -92,6 +96,54 @@ namespace SimplePaint
         private void PictureBox1_MouseUp(object sender, MouseEventArgs e)
         {
             drawing = false;
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            using (Graphics g = Graphics.FromImage(canvas))
+            using (Pen pen = new Pen(penColor, penSize))
+            {
+                int x = (canvas.Width - 100) / 2;
+                int y = (canvas.Height - 100) / 2;
+                g.DrawRectangle(pen, x, y, 100, 100);
+            }
+            pictureBox1.Invalidate();
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            penColor = Color.Green;
+            penSize = 5;
+        }
+
+        private void Button6_Click(object sender, EventArgs e)
+        {
+            using (Graphics g = Graphics.FromImage(canvas))
+            using (Pen pen = new Pen(penColor, penSize))
+            {
+                int x = (canvas.Width - 100) / 2;
+                int y = (canvas.Height - 100) / 2;
+                g.DrawEllipse(pen, x, y, 100, 100);
+            }
+            pictureBox1.Invalidate();
+        }
+
+        private void Button8_Click(object sender, EventArgs e)
+        {
+            penColor = Color.Red;
+            penSize = 5;
+        }
+
+        private void Button9_Click(object sender, EventArgs e)
+        {
+            penColor = Color.Blue;
+            penSize = 5;
+        }
+
+        private void Button10_Click(object sender, EventArgs e)
+        {
+            penColor = Color.Black;
+            penSize = 5;
         }
     }
 }

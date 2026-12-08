@@ -12,19 +12,18 @@ namespace WinFormsApp1Calc
             InitializeComponent();
         }
 
-        // ¬се цифры и точка идут сюда
+        
         private void Number_Click(object sender, EventArgs e)
         {
             textBox1.Text += ((Button)sender).Text;
         }
 
-        // ќперации
+       
         private void button12_Click(object sender, EventArgs e) { SaveNumber("+"); }
         private void button13_Click(object sender, EventArgs e) { SaveNumber("-"); }
         private void button14_Click(object sender, EventArgs e) { SaveNumber("*"); }
         private void button15_Click(object sender, EventArgs e) { SaveNumber("/"); }
 
-        // –авно
         private void button11_Click(object sender, EventArgs e)
         {
             double secondNum = double.Parse(textBox1.Text);
@@ -37,8 +36,6 @@ namespace WinFormsApp1Calc
 
             textBox1.Text = result.ToString();
         }
-
-        // C Ч сброс всего
         private void button20_Click(object sender, EventArgs e)
         {
             textBox1.Clear();
@@ -46,13 +43,11 @@ namespace WinFormsApp1Calc
             operation = "";
         }
 
-        // CE Ч очистить ввод
         private void button19_Click(object sender, EventArgs e)
         {
             textBox1.Clear();
         }
 
-        // % Ч процент
         private void button18_Click(object sender, EventArgs e)
         {
             double value = double.Parse(textBox1.Text);
