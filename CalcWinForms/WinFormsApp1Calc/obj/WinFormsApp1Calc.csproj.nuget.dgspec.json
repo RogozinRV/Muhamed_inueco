@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\24300456\\source\\repos\\WinFormsApp1Calc\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj": {}
+    "C:\\Users\\24300456\\source\\repos\\CalcWinForms\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj": {}
   },
   "projects": {
-    "C:\\Users\\24300456\\source\\repos\\WinFormsApp1Calc\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj": {
+    "C:\\Users\\24300456\\source\\repos\\CalcWinForms\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\24300456\\source\\repos\\WinFormsApp1Calc\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj",
+        "projectUniqueName": "C:\\Users\\24300456\\source\\repos\\CalcWinForms\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj",
         "projectName": "WinFormsApp1Calc",
-        "projectPath": "C:\\Users\\24300456\\source\\repos\\WinFormsApp1Calc\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj",
+        "projectPath": "C:\\Users\\24300456\\source\\repos\\CalcWinForms\\WinFormsApp1Calc\\WinFormsApp1Calc.csproj",
         "packagesPath": "C:\\Users\\24300456\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\24300456\\source\\repos\\WinFormsApp1Calc\\WinFormsApp1Calc\\obj\\",
+        "outputPath": "C:\\Users\\24300456\\source\\repos\\CalcWinForms\\WinFormsApp1Calc\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\24300456\\AppData\\Roaming\\NuGet\\NuGet.Config",

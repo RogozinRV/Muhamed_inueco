@@ -30,5 +30,33 @@ namespace Notepad
                 File.WriteAllText(dialog.FileName, richTextBox1.Text);
             }
         }
+        private void button3_Click(object sender, EventArgs e)
+        {
+            richTextBox1.Font = new Font("Arial", richTextBox1.Font.Size);
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            richTextBox1.Font = new Font("Times New Roman", richTextBox1.Font.Size);
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            richTextBox1.Font = new Font("Courier New", richTextBox1.Font.Size);
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            float size = richTextBox1.Font.Size + 2;
+            if (size > 72) size = 72;
+            richTextBox1.Font = new Font(richTextBox1.Font.FontFamily, size);
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            float size = richTextBox1.Font.Size - 2;
+            if (size < 6) size = 6;
+            richTextBox1.Font = new Font(richTextBox1.Font.FontFamily, size);
+        }
     }
 }
